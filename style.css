@@ -1,0 +1,85 @@
+*{
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100dvw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+#kikokotoo{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    padding: 5px;
+    gap: 5px;
+}
+
+#kikokotoo > div:first-child{
+    padding: 15px;
+    font-size: 24px;
+    color: rgb(77, 77, 77);
+    font-weight: bold;
+    text-align: right;
+    border-radius: 5px;
+    background: linear-gradient(#fff 20%, #dbdbdb);
+    box-shadow: inset 0 0 5px #000;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#kikokotoo > div:last-child{
+    flex-grow: 1;
+    display: flex;
+    gap: 5px;
+}
+
+#kikokotoo > div:last-child div{
+    display: grid; 
+    gap: 5px;
+}
+
+.digits{
+    grid-template-columns: repeat(3, 1fr);
+    flex-grow: 1;
+    width: 60%;
+}
+
+.digits + div{
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    flex-grow: 1;
+}
+
+.digits + div > button{
+    background-color: rgb(221, 142, 142);
+}
+
+.digits + div > button:last-child{
+    grid-column: span 2;
+    grid-row: span 2;
+    background-color: rgb(255, 69, 1);
+}
+
+button{
+    border-radius: 5px;
+    border:none;
+    /* background: radial-gradient(#fff 60%, #7e7e7e); */
+    box-shadow: 0 0 2px #505050;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+@media screen and (min-width: 980px){
+    #kikokotoo{
+        width: 280px;
+        height: 280px;
+    }
+}
